@@ -141,25 +141,42 @@
 
 	<h2>Enquiry Form</h2>
 	<form>
-		Name : <input type="text" placeholder="Entre your name" />
-		<br>
-		Address: <textarea name="address" placeholder="Enter your address"></textarea>
-		<br>
-		Gender : <input type="radio" name="gender" value="M" />Male
-		<input type="radio" name="gender" value="F" />Female
-		<br>
-		<br>
-		Country : 
-		<select>
-			<option>
-				India
-			</option>
-		</select>
-		<br>
-		<br>
-		<input type="submit" value="Submit" value="send" />
-		<input type="reset" value="Reset" />
+		<fieldset>
+			Name : <input type="text" placeholder="Entre your name" />
+			<br>
+			Address: <textarea name="address" placeholder="Enter your address"></textarea>
+			<br>
+			Gender : <input type="radio" name="gender" value="M" />Male
+			<input type="radio" name="gender" value="F" />Female
+			<br>
+			<br>
+			Country :
+			<select>
+				<optiongroup label="Asia">
+					<option value="india">INDIA </option>
+					<option value="china">CHINA</option>
+				</optiongroup>
+				<optgroup label="Europe">
+					<option value="france">FRANCE</option>
+					<option value="germany">GERMANY</option>
+				</optgroup>
 
+			</select>
+			<br>
+			<br>
+			Hobbies:
+			<br>
+			<input type="checkbox" name="hobbies[]" value="dancing" />Dancing
+
+			<input type="checkbox" name="hobbies[]" value="singing" /> Singing
+			<br>
+			<br>
+			Image:
+			<input type="file" name="image" />
+			<br>
+			<input type="submit" value="Submit" value="send" />
+			<input type="reset" value="Reset" />
+		</fieldset>
 	</form>
 
 
