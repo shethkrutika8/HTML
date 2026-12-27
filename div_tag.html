@@ -14,17 +14,63 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Div</title>
+    <style>
+        .main {
+            width: 500px;
+            height: 500px;
+            background-color: lightblue;
+        }
+
+        #parent-row-1 {
+            width: 250px;
+            height: 250px;
+            background-color: lightgoldenrodyellow;
+            
+        }
+
+        #parent-row-2 {
+            width: 250px;
+            height: 250px;
+            background-color: lightgreen;
+        }
+
+        .col1 {
+            width: 250px;
+            height: 250px;
+            background-color: lightblue;
+            float: left;
+        }
+
+        .col2 {
+            width: 250px;
+            height: 250px;
+            background-color: lightgreen;
+            float: left;
+        }
+    </style>
 </head>
 
 <body>
-    <div> <!--Main Division-->
-        <div>
-            Home
+    <div class="main"> <!--Main Division-->
+        <div id="parent-row-1"><!--Sub Division-->
+            <div class="col1"><!--col1-->
+                Home
+            </div>
+            <div class="col2"><!--col2-->
+                About
+            </div>
         </div>
-        <div>
-            About
+        <hr>
+        <div id="parent-row-2">
+            <div class="col1"><!--col3-->
+                Gallary
+            </div>
+            <div class="col2">
+                Contact
+            </div>
         </div>
     </div>
+
 
 </body>
 
